@@ -6,3 +6,7 @@ set(CMAKE_C_STANDARD 11)
 
 add_executable(splatinit
         splatinit.c)
+
+if(UNIX)
+    target_link_libraries(splatinit PRIVATE m)
+endif()

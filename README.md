@@ -70,3 +70,14 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 
 - The program is inspired by the "3D Gaussian Splatting for Real-Time Radiance Field Rendering" project.
 - The [stb_image.h](https://github.com/nothings/stb/blob/master/stb_image.h) library is used for loading image files.
+## CI analysis
+
+GitHub Actions builds the project and runs [SonarCloud analysis](https://sonarcloud.io/project/overview?id=afloresescarcega_splatinit)
+for pushes to `main` and pull requests from this repository. The analysis uses
+CMake's compilation database and waits for the quality gate result. Fork pull
+requests are skipped because GitHub does not expose repository secrets to them.
+
+The workflow requires a repository Actions secret named `SONAR_TOKEN`, containing
+a SonarCloud token with analysis permission. Automatic Analysis in SonarCloud must
+be disabled when using this CI workflow. Only `splatinit.c` is analyzed; the vendored
+`stb_image.h` is excluded from the source scope.
