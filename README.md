@@ -1,5 +1,7 @@
 # Splatinit
 
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=afloresescarcega_splatinit&metric=alert_status)](https://sonarcloud.io/project/overview?id=afloresescarcega_splatinit)
+
 Splatinit is a C program that converts an image (and optionally a depth map) into a 3D Gaussian Splat representation. The output is a .ply file compatible with the format produced in the "3D Gaussian Splatting for Real-Time Radiance Field Rendering" project. The program creates a single unoptimized 3D Gaussian Splat per pixel without any optimizations or Spherical Harmonics. Nor does it add view-dependent colors.
 
 ## Features
